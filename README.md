@@ -20,7 +20,7 @@ I also build course StoryMaps that turn published research and public spatial da
 ### 1. Land-cover change along the SH 29 corridor, Central Texas
 **Type:** Undergraduate research (OSU URSA)  
 **Role:** First author  
-**Dates:** January 2026 – present  
+**Dates:** January 2026 – December 2026  
 **Status:** Manuscript submitted to JEOGA, August 2026 · research showcase / symposium presentation, January 2027  
 **Co-author:** Peder Nelson
 **Live map:** https://arcg.is/uSPeG2
