@@ -76,3 +76,7 @@ That covers files I created and posted here. It does not cover:
 - the ArcGIS StoryMap (hosted on ArcGIS)
 - USDA LCMS, ESA WorldCover, or other third-party datasets
 - the historical JEOGA manuscript or other manuscripts
+
+## Repository timeline
+
+[Version and file timeline](VERSION_TIMELINE.md): dated changes and pinned file history for the repository’s branches and folders.
