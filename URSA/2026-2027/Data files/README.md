@@ -12,6 +12,19 @@
 | [Annual land use](LCMS_Annual_Land_Use_1997-2025.csv), [land cover](LCMS_Annual_Land_Cover_1997-2025.csv), [disturbance](LCMS_Annual_Change_1997-2025.csv), [tree canopy](LCMS_Annual_Tree_Canopy_1997-2025.csv) | Four study-area summary exports. One row per year, 1997–2025, with mapped area shares or canopy percentages as labeled. These are aggregate exports, with no replacement for the original GIS polygon. |
 | WorldCover [2020 v100](WorldCover_2020_v100_SH29_CEO_Sample_Envelope.tif), [2021 v200](WorldCover_2021_v200_SH29_CEO_Sample_Envelope.tif), and [point counts](WorldCover_SH29_CEO_Point_Class_Counts.csv) | Native-grid sample-envelope extracts and mapped class counts. Use the limits and attribution below. |
 
+## Version timeline
+
+Dates below are for file or revision milestones, not imagery dates, publication dates or submission receipts. Read oldest to newest.
+
+| Date | Version or file | Status and what changed |
+|---|---|---|
+| 2026-04-30 | [Original CEO plot CSV](ceo-URSA2026-Austin-TX-plot-data-2026-04-30.csv) and [point CSV](ceo-URSA2026-Austin-TX-sample-data-2026-04-30.csv) | **Original inputs.** Date from the export filenames. Retained unchanged as the reference for the historical inventory. |
+| 2026-12-08 | [Historical V1 manuscript PDF](JEOGA_Submission_URSA_Project.pdf) | **Historical manuscript.** This is the date this PDF was [added to GitHub](https://github.com/JBSpiritous/My-GIS-Projects/commit/210f9f41a17997b9e4d9d05a7b7ea012e06ff00a), not its original journal submission date. The original estimates and figures remain available for comparison. |
+| 2026-12-15, early drafts | V2 working, expanded and literature drafts | **Superseded.** The revision added methods and literature, examined competing explanations, and renumbered the final questions as RQ1 (land use and cover) and RQ2 (disturbance). Intermediate manuscript files are not published here. |
+| 2026-12-15, review and layout passes | V2 author-review, layout and proofreading drafts | **Superseded.** These passes incorporated the author’s layout, restored the side-by-side figures, and corrected text styling and page breaks. |
+| 2026-12-15, after those passes | V2 conclusion-review draft, *Urban Expansion Along Texas’s SH 29* | **Current manuscript.** The conclusion now answers both research questions using the checked data and identifies the hydrology hypothesis as untested. The 24-page proof is privately held by the author; V2 has not been submitted. |
+| 2026-12-15, data release | [V2 reproducibility files on GitHub](https://github.com/JBSpiritous/My-GIS-Projects/commit/66c07bd89a63dbabc5a7c5caf832083486cfd7b3) | **Current public data record.** The four LCMS CSVs and WorldCover extracts/counts in the inventory above accompany the revision. Historical files remain unchanged. |
+
 ## Changes in the revised analysis
 
 1. **Land use and cover (RQ1):** Developed land use rose from 4.53% to 21.66%; Forest land use fell from 52.39% to 33.08%; and Tree land cover fell from 54.95% to 35.70%. These are separate product fields, not interchangeable with percent canopy cover. Correlations compare 28 year-to-year differences and do not identify pixel transitions.

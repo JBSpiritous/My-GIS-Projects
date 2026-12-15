@@ -33,7 +33,7 @@ The revised manuscript, *Urban Expansion Along Texas’s SH 29*, asks how mapped
 - The original Collect Earth Online (CEO) record contains 37 sample units and 3,700 interpreted points. Its published tally was preserved; the revision documents how regrouping the labels changes the tally. Sample counts are not area estimates.
 - The 2016 and 2026 images and legacy estimates document the original study context. The verified annual series ends in 2025; the legacy 2026 developed-area estimate was not reconciled to it. The proposed Balcones Escarpment hydrology mechanism remains an untested hypothesis.
 
-**Files:** [Data inventory, methods and limits](URSA/2026-2027/Data%20files/README.md) · [Historical V1 manuscript](URSA/2026-2027/Data%20files/JEOGA_Submission_URSA_Project.pdf)
+**Files:** [Data inventory, methods and limits](URSA/2026-2027/Data%20files/README.md) · [Version timeline](URSA/2026-2027/Data%20files/README.md#version-timeline) · [Historical V1 manuscript](URSA/2026-2027/Data%20files/JEOGA_Submission_URSA_Project.pdf)
 
 ---
 
