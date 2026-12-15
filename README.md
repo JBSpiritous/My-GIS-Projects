@@ -20,31 +20,20 @@ I also build course StoryMaps that turn published research and public spatial da
 ### 1. Land-cover change along the SH 29 corridor, Central Texas
 **Type:** Undergraduate research (OSU URSA)  
 **Role:** First author  
-**Dates:** January 2026 – December 2026  
-**Status:** Manuscript submitted to JEOGA, August 2026 · research showcase / symposium presentation, January 2027  
-**Co-author:** Peder Nelson
-**Live map:** https://arcg.is/uSPeG2
+**Study corridor:** Liberty Hill to Georgetown, Texas  
+**Status:** V2 author-review draft (December 2026); not submitted  
+**Co-author:** Peder Nelson  
+**Live map (original project):** https://arcg.is/uSPeG2
 
-Rapid development along SH 29 has converted farmland and woodland into subdivisions and commercial centers. This project documents that change from 2016 to 2026 with two complementary methods.
+The revised manuscript, *Urban Expansion Along Texas’s SH 29*, asks how mapped land use and land cover changed along the corridor and how the timing and intensity of disturbance differed across periods.
 
-**Methods**
-- 37 Collect Earth Online primary sample units (100 m × 100 m), 100 points interpreted in each unit from high-resolution imagery
-- Annual USDA LCMS land-cover and change metrics for developed land, agriculture/grassland, tree canopy, and mechanical clearing
-- Comparison of CEO labels with ESA WorldCover and USGS LCMAP at the same plots
+**What the revised analysis shows**
+- In the 1997–2025 USDA Forest Service LCMS study-area exports, developed land use increased from 4.53% to 21.66%, forest land use declined from 52.39% to 33.08%, and the Tree land-cover class declined from 54.95% to 35.70%.
+- Mechanical land transformation and tree removal both reached their highest mapped annual shares in 2022. Recent average disturbance remained higher even after 2022 was excluded. The data do not attribute the peak to a particular construction project.
+- The original Collect Earth Online (CEO) record contains 37 sample units and 3,700 interpreted points. Its published tally was preserved; the revision documents how regrouping the labels changes the tally. Sample counts are not area estimates.
+- The 2016 and 2026 images and legacy estimates document the original study context. The verified annual series ends in 2025; the legacy 2026 developed-area estimate was not reconciled to it. The proposed Balcones Escarpment hydrology mechanism remains an untested hypothesis.
 
-**Results**
-- Developed land increased from about 5–8% (2016) to about 50–52% (2026)
-- Tree canopy declined from about 48% to 22%
-- Peak clearing around 2022, aligned with Santa Rita Ranch and related construction
-- Of 37 sample units, 46% remained tree-dominated, and 19% were already primarily built-up
-
-**Files in this repo**
-- Manuscript PDF
-- Key figures (plot map, 2016 vs 2026 comparison)
-- Summary table of LCMS trends
-
-**Citation**  
-Bright, J. D., & Nelson, P. *Documenting Rapid Land-Cover Change Along the SH 29 Corridor, Central Texas, Using Collect Earth Online and LCMS Data.* Manuscript submitted to JEOGA, 2026.
+**Files:** [Data inventory, methods and limits](URSA/2026-2027/Data%20files/README.md) · [Historical V1 manuscript](URSA/2026-2027/Data%20files/JEOGA_Submission_URSA_Project.pdf)
 
 ---
 
@@ -68,7 +57,7 @@ This is a literature-and-cartography project, not original image classification.
 | `storymap-wv-coal/` | Link and short write-up for the course StoryMap |
 | `Jonathan_B_CV.pdf` | Resume |
 
-The JEOGA manuscript is not stored in this repository. WorldCover archive rasters/files are available on request because of file size.
+The historical V1 manuscript is in the URSA data folder. The V2 author-review manuscript is not distributed here. The two small WorldCover extracts and their attribution are documented in the URSA data inventory; full source tiles remain with ESA.
 
 ---
 
@@ -86,4 +75,4 @@ This repository is licensed under the MIT License. See `LICENSE`.
 That covers files I created and posted here. It does not cover:
 - the ArcGIS StoryMap (hosted on ArcGIS)
 - USDA LCMS, ESA WorldCover, or other third-party datasets
-- the JEOGA manuscript
+- the historical JEOGA manuscript or other manuscripts

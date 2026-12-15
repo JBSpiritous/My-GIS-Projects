@@ -1,0 +1,12 @@
+ESA class code,Class name,2020 v100 mapped point count,2021 v200 mapped point count
+10,Tree cover,1667,1798
+20,Shrubland,0,0
+30,Grassland,1442,1500
+40,Cropland,4,84
+50,Built-up,270,283
+60,Bare/sparse vegetation,310,35
+70,Snow and ice,0,0
+80,Permanent water,7,0
+90,Herbaceous wetland,0,0
+95,Mangroves,0,0
+100,Moss and lichen,0,0
