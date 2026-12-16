@@ -5,7 +5,8 @@
 **Study corridor:** Liberty Hill to Georgetown, Texas  
 **Status:** V2 author-review draft (December 2026); not submitted  
 **Co-author:** Peder Nelson  
-**Live map (original project):** https://arcg.is/uSPeG2
+**V2 StoryMap:** [Urban Expansion Along Texas SH 29](https://arcg.is/15KCO93)  
+**Original project map (V1):** [ArcGIS StoryMap](https://arcg.is/uSPeG2)
 
 The revised manuscript, *Urban Expansion Along Texas’s SH 29*, asks how mapped land use and land cover changed along the corridor and how the timing and intensity of disturbance differed across periods.
 
