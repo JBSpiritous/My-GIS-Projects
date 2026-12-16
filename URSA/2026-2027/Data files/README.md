@@ -7,11 +7,11 @@
 ## Start here
 
 - **Reproduce the revised summaries:** start with the four annual LCMS CSVs. The WorldCover files are a separate supporting audit.
-- **Trace the original study:** use the original CEO exports, project report, and historical V1 PDF. The [version timeline](#version-timeline) distinguishes these from the current public data record.
+- **Trace the original study:** use the original CEO exports, project report, and V1 PDF (Superseded by V2). The [version timeline](#version-timeline) distinguishes these from the current public data record.
 
 | Material | How to use it |
 |---|---|
-| [Historical manuscript (V1)](JEOGA_Submission_URSA_Project.pdf) and [project data report](URSA_Project_Master_Data.pdf) | Original methods, figures, observations and estimates. Retained unchanged. |
+| [V1 manuscript (Superseded by V2)](JEOGA_Submission_URSA_Project.pdf) and [project data report](URSA_Project_Master_Data.pdf) | Original methods, figures, observations and estimates. Retained unchanged. |
 | [Original CEO plot CSV](ceo-URSA2026-Austin-TX-plot-data-2026-04-30.csv), [spreadsheet](ceo-URSA2026-Austin-TX-plot-data-2026-04-30.xlsx), and [point CSV](ceo-URSA2026-Austin-TX-sample-data-2026-04-30.csv) | Original inventory of 37 plots with 100 interpreted points each. The manuscript retains the historical tally and documents regrouping sensitivity. |
 | [Original WorldCover extraction notes](LC_accuracy_assessment_WC_extraction_downloadable_v171_uiLabel_panelBColorBy.pdf) | Historical product comparison context. Separate from the new point-frequency outputs. |
 | [Annual land use](LCMS_Annual_Land_Use_1997-2025.csv), [land cover](LCMS_Annual_Land_Cover_1997-2025.csv), [disturbance](LCMS_Annual_Change_1997-2025.csv), [tree canopy](LCMS_Annual_Tree_Canopy_1997-2025.csv) | Four study-area summary exports. One row per year, 1997–2025, with mapped area shares or canopy percentages as labeled. These are aggregate exports, with no replacement for the original GIS polygon. |
@@ -24,11 +24,12 @@ Dates below are for file or revision milestones, not imagery dates, publication 
 | Date | Version or file | Status and what changed |
 |---|---|---|
 | 2026-04-30 | [Original CEO plot CSV](ceo-URSA2026-Austin-TX-plot-data-2026-04-30.csv) and [point CSV](ceo-URSA2026-Austin-TX-sample-data-2026-04-30.csv) | **Original inputs.** Date from the export filenames. Retained unchanged as the reference for the historical inventory. |
-| 2026-12-08 | [Historical V1 manuscript PDF](JEOGA_Submission_URSA_Project.pdf) | **Historical manuscript.** This is the date this PDF was [added to GitHub](https://github.com/JBSpiritous/My-GIS-Projects/commit/210f9f41a17997b9e4d9d05a7b7ea012e06ff00a), not its original journal submission date. The original estimates and figures remain available for comparison. |
+| 2026-12-08 | [Historical V1 manuscript PDF](JEOGA_Submission_URSA_Project.pdf) | **Superseded by V2.** Retained as a historical manuscript. This is the date this PDF was [added to GitHub](https://github.com/JBSpiritous/My-GIS-Projects/commit/210f9f41a17997b9e4d9d05a7b7ea012e06ff00a), not its original journal submission date. The original estimates and figures remain available for comparison. |
 | 2026-12-15, early drafts | V2 working, expanded and literature drafts | **Superseded.** The revision added methods and literature, examined competing explanations, and renumbered the final questions as RQ1 (land use and cover) and RQ2 (disturbance). Intermediate manuscript files are not published here. |
 | 2026-12-15, review and layout passes | V2 author-review, layout and proofreading drafts | **Superseded.** These passes incorporated the author’s layout, restored the side-by-side figures, and corrected text styling and page breaks. |
-| 2026-12-15, after those passes | V2 conclusion-review draft, *Urban Expansion Along Texas’s SH 29* | **Current manuscript.** The conclusion now answers both research questions using the checked data and identifies the hydrology hypothesis as untested. The 24-page proof is privately held by the author; V2 has not been submitted. |
+| 2026-12-15, after those passes | V2 conclusion-review draft, *Urban Expansion Along Texas’s SH 29* | **Current manuscript.** The conclusion now answers both research questions using the checked data and identifies the hydrology hypothesis as untested. The [24-page proof](../URSA_Manuscript_V2_JEOGA_Conclusion_Review.pdf) was added to GitHub on Dec. 16; V2 has not been submitted. |
 | 2026-12-15, data release | [V2 reproducibility files on GitHub](https://github.com/JBSpiritous/My-GIS-Projects/commit/66c07bd89a63dbabc5a7c5caf832083486cfd7b3) | **Current public data record.** The four LCMS CSVs and WorldCover extracts/counts in the inventory above accompany the revision. Historical files remain unchanged. |
+| 2026-12-16 | [V2 author-review draft PDF](../URSA_Manuscript_V2_JEOGA_Conclusion_Review.pdf) | **Current public manuscript draft.** V1 labeled superseded, with its original file and path unchanged. GitHub posting only; no journal submission. |
 
 ## Changes in the revised analysis
 

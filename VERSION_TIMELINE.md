@@ -2,7 +2,7 @@
 
 This index describes the branches and folders found on 2026-12-15, before this documentation change. Times are Git committer times in UTC. Within each timeline, entries run oldest to newest. “Current” refers to the default branch's documented baseline, not a release or deployment. Links to pinned history preserve the audited scope; GitHub has the full history beyond the listed recent entries. Add significant new entries when files change. Leave superseded files and branches in place unless a separate decision says otherwise.
 
-**Research materials:** Use the [URSA manuscript and data chronology](URSA/2026-2027/Data%20files/README.md#version-timeline) for file-level versions and the current/superseded distinction. The V2 manuscript itself is not in this public repository.
+**Research materials:** Use the [URSA manuscript and data chronology](URSA/2026-2027/Data%20files/README.md#version-timeline) for file-level versions and the current/superseded distinction. The [V2 author-review PDF](URSA/2026-2027/URSA_Manuscript_V2_JEOGA_Conclusion_Review.pdf) is the current public draft. V1 is superseded but remains available at its historical link.
 
 ## Branch directory
 
@@ -31,6 +31,7 @@ Folder timelines: [`URSA`](#folder-1) · [`URSA/2026-2027`](#folder-2) · [`URSA
 | Date (UTC) | Change | Scope |
 | --- | --- | --- |
 | 2026-12-16 | Reorganized the technical portfolio and added project landing pages. | Root discovery, URSA, the data inventory, and West Virginia StoryMap. Existing data, manuscript, résumé, and original StoryMap note paths and contents were preserved. |
+| 2026-12-16 | Added the [URSA V2 author-review PDF](URSA/2026-2027/URSA_Manuscript_V2_JEOGA_Conclusion_Review.pdf) to the study folder. | V1 marked Superseded by V2; original PDF and data unchanged. No journal submission. |
 
 ## Folder timelines
 

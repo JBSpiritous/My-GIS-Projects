@@ -13,7 +13,7 @@ Jonathan D. Bright · Oregon State University · Geography & Geospatial Science
 
 ### 1. Land-cover change along the SH 29 corridor, Central Texas
 
-The [URSA research overview](URSA/README.md) links to the study findings and limitations. The [data inventory](URSA/2026-2027/Data%20files/README.md) distinguishes the 1997–2025 LCMS exports, the original Collect Earth Online records, and the supporting WorldCover audit. The historical V1 manuscript is public; the V2 author-review manuscript is not distributed here.
+The [URSA research overview](URSA/README.md) links to the study findings and limitations. The [data inventory](URSA/2026-2027/Data%20files/README.md) distinguishes the 1997–2025 LCMS exports, the original Collect Earth Online records, and the supporting WorldCover audit. Read the [V2 author-review draft (PDF)](URSA/2026-2027/URSA_Manuscript_V2_JEOGA_Conclusion_Review.pdf). V1 is superseded by V2 but remains available for historical comparison.
 
 ### 2. West Virginia coal mining StoryMap
 
