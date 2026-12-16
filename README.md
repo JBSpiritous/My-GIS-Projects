@@ -14,6 +14,7 @@ This GitHub repository is my **technical portfolio**: project notes, methods, da
 | --- | --- | --- |
 | **Urban Expansion Along Texas’s SH 29** | Undergraduate remote-sensing research on land use, land cover, and disturbance | [Research overview](URSA/2026-2027/README.md) · [Data and methods](URSA/2026-2027/Data%20files/README.md) |
 | **West Virginia coal mining** | Course project combining thematic cartography with published environmental and economic research | [StoryMap project](storymap-wv-coal/README.md) · [Open the StoryMap](https://arcg.is/1CTyrn3) |
+| **McDonald Observatory and the West Texas Oilfields** | Course project comparing satellite-observed nighttime light with ground-level views near McDonald Observatory and the Alpine High oilfield | [Open the StoryMap](https://arcg.is/11rWLq3) |
 
 ### 1. Land-cover change along the SH 29 corridor, Central Texas
 
