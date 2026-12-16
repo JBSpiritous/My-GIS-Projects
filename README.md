@@ -7,6 +7,11 @@ I work on land-cover change, visual image interpretation, and public-facing map 
 **Links:** [ORCID](https://orcid.org/0009-0001-6780-149X) · [Linktree](https://linktr.ee/JBSpirit) · JBSpiritous@proton.me
 ---
 
+## Portfolio
+
+- **Public GIS portfolio:** [Browse my ArcGIS StoryMaps collection](https://arcg.is/09fzrn1) to flip through my StoryMaps in one place.
+- **Technical GIS portfolio:** This GitHub repository documents my methods, data sources, and project files.
+
 ## About
 I am a GIS & Data Science student at Oregon State University. Through the URSA program, I completed an independent remote-sensing study of rapid urbanization along State Highway 29 between Liberty Hill and Georgetown, Texas. I submitted that manuscript to the *Journal of Earth Observation and Geospatial Applications* (JEOGA) in August 2026.
 
