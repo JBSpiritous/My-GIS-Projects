@@ -30,6 +30,7 @@ Dates below are for file or revision milestones, not imagery dates, publication 
 | 2026-12-15, after those passes | V2 conclusion-review draft, *Urban Expansion Along Texas’s SH 29* | **Current manuscript.** The conclusion now answers both research questions using the checked data and identifies the hydrology hypothesis as untested. The [24-page proof](../URSA_Manuscript_V2_JEOGA_Conclusion_Review.pdf) was added to GitHub on Dec. 16; V2 has not been submitted. |
 | 2026-12-15, data release | [V2 reproducibility files on GitHub](https://github.com/JBSpiritous/My-GIS-Projects/commit/66c07bd89a63dbabc5a7c5caf832083486cfd7b3) | **Current public data record.** The four LCMS CSVs and WorldCover extracts/counts in the inventory above accompany the revision. Historical files remain unchanged. |
 | 2026-12-16 | [V2 author-review draft PDF](../URSA_Manuscript_V2_JEOGA_Conclusion_Review.pdf) | **Current public manuscript draft.** V1 labeled superseded, with its original file and path unchanged. GitHub posting only; no journal submission. |
+| 2026-12-16 | [V2 PDF, Table 2a correction](../URSA_Manuscript_V2_JEOGA_Conclusion_Review.pdf) | **Current public manuscript draft.** Caption moved directly above the sensitivity table and its reference corrected. Table values and footnotes unchanged. |
 
 ## Changes in the revised analysis
 

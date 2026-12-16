@@ -32,6 +32,7 @@ Folder timelines: [`URSA`](#folder-1) · [`URSA/2026-2027`](#folder-2) · [`URSA
 | --- | --- | --- |
 | 2026-12-16 | Reorganized the technical portfolio and added project landing pages. | Root discovery, URSA, the data inventory, and West Virginia StoryMap. Existing data, manuscript, résumé, and original StoryMap note paths and contents were preserved. |
 | 2026-12-16 | Added the [URSA V2 author-review PDF](URSA/2026-2027/URSA_Manuscript_V2_JEOGA_Conclusion_Review.pdf) to the study folder. | V1 marked Superseded by V2; original PDF and data unchanged. No journal submission. |
+| 2026-12-16 | Corrected the Table 2a caption and in-text reference in the URSA V2 PDF. | Layout and wording only; table values and footnotes unchanged. |
 
 ## Folder timelines
 
