@@ -36,6 +36,7 @@ Folder timelines: [`URSA`](#folder-1) · [`URSA/2026-2027`](#folder-2) · [`URSA
 | 2026-12-16 | Linked the [V2 ArcGIS StoryMap](https://arcg.is/1Djn5b0) from the URSA project page. | [Project link update](https://github.com/JBSpiritous/My-GIS-Projects/commit/cc4b4f8896492f3aba5d6437595bcad92160e1ab); original map link retained. |
 | 2026-12-16 | Corrected the V2 StoryMap link to the public portfolio copy. | [Link correction](https://github.com/JBSpiritous/My-GIS-Projects/commit/2ec3db2d2c163e50c7e1499df98ed43022d8123b); original V1 map link unchanged. |
 | 2026-12-16 | Featured the [GIS Portfolio collection](https://arcg.is/09fzrn1) above the technical project index. | [README update](https://github.com/JBSpiritous/My-GIS-Projects/commit/968ea682aa45a02e422ac355ba285bac23dd570b); the collection itself was not changed. |
+| 2026-12-16 | Added [McDonald Observatory and the West Texas Oilfields](https://arcg.is/11rWLq3) to the project index. | [README update](https://github.com/JBSpiritous/My-GIS-Projects/commit/2934ec5fd221bb80b0f405241a8fe5cd417f64b8); StoryMap link only. |
 
 ## Folder timelines
 
