@@ -22,6 +22,7 @@ This index describes the branches and folders found on 2026-12-15, before this d
 | 2026-12-08 09:08:24 UTC | 2026 JEOG submission | [`210f9f41`](https://github.com/JBSpiritous/My-GIS-Projects/commit/210f9f41a17997b9e4d9d05a7b7ea012e06ff00a) |
 | 2026-12-15 09:31:50 UTC | Document URSA V2 and add verified land-change data | [`66c07bd8`](https://github.com/JBSpiritous/My-GIS-Projects/commit/66c07bd89a63dbabc5a7c5caf832083486cfd7b3) |
 | 2026-12-15 09:40:01 UTC | Index URSA file history in chronological order | [`ccfd205d`](https://github.com/JBSpiritous/My-GIS-Projects/commit/ccfd205d2f64dc0bdcf018819ee2f6dd7bfc111f) |
+| 2026-12-16 09:04:40 UTC | Link the public ArcGIS StoryMaps collection and distinguish it from the GitHub technical portfolio | [`4a326242`](https://github.com/JBSpiritous/My-GIS-Projects/commit/4a326242897208de2eee36c172d410e999ea38dd) |
 
 Folder timelines: [`URSA`](#folder-1) · [`URSA/2026-2027`](#folder-2) · [`URSA/2026-2027/Data files`](#folder-3) · [`storymap-wv-coal`](#folder-4)
 
