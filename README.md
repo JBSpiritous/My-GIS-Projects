@@ -2,7 +2,11 @@
 
 Jonathan D. Bright · Oregon State University · Geography & Geospatial Science
 
-**[Browse the public GIS portfolio](https://arcg.is/09fzrn1)** for all my ArcGIS StoryMaps in one place. This GitHub repository is the **technical portfolio**: project notes, methods, data, sources, and version history.
+## GIS Portfolio
+
+**[Open the ArcGIS StoryMaps collection](https://arcg.is/09fzrn1)** to browse my public GIS portfolio in one place.
+
+This GitHub repository is my **technical portfolio**: project notes, methods, data, sources, and version history.
 
 ## Projects
 
