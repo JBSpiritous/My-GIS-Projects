@@ -2,7 +2,12 @@
 
 **December 2026.** This folder preserves the original study materials and adds the data behind the revised numerical results and the separate WorldCover audit. The revised manuscript, *Urban Expansion Along Texas’s SH 29*, is an author-review draft and has not been submitted; it is not distributed here.
 
+[Study overview](../README.md) · [URSA research index](../../README.md) · [Data folder history](../../../VERSION_TIMELINE.md#folder-3)
+
 ## Start here
+
+- **Reproduce the revised summaries:** start with the four annual LCMS CSVs. The WorldCover files are a separate supporting audit.
+- **Trace the original study:** use the original CEO exports, project report, and historical V1 PDF. The [version timeline](#version-timeline) distinguishes these from the current public data record.
 
 | Material | How to use it |
 |---|---|

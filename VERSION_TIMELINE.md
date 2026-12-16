@@ -26,6 +26,12 @@ This index describes the branches and folders found on 2026-12-15, before this d
 
 Folder timelines: [`URSA`](#folder-1) · [`URSA/2026-2027`](#folder-2) · [`URSA/2026-2027/Data files`](#folder-3) · [`storymap-wv-coal`](#folder-4)
 
+## Repository organization milestones
+
+| Date (UTC) | Change | Scope |
+| --- | --- | --- |
+| 2026-12-16 | Reorganized the technical portfolio and added project landing pages. | Root discovery, URSA, the data inventory, and West Virginia StoryMap. Existing data, manuscript, résumé, and original StoryMap note paths and contents were preserved. |
+
 ## Folder timelines
 
 Each folder has a dated timeline from the listed branch and a pinned history link for every branch containing that folder. The dated entries are not a claim that branch histories are identical.
