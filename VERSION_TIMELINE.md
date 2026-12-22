@@ -39,6 +39,8 @@ Folder timelines: [`URSA`](#folder-1) · [`URSA/2026-2027`](#folder-2) · [`URSA
 | 2026-12-16 | Added [McDonald Observatory and the West Texas Oilfields](https://arcg.is/11rWLq3) to the project index. | [README update](https://github.com/JBSpiritous/My-GIS-Projects/commit/2934ec5fd221bb80b0f405241a8fe5cd417f64b8); StoryMap link only. |
 | 2026-12-16 | Removed the Full Sail entry from the public résumé. | Only the existing résumé's education lines were removed; its path is unchanged. |
 
+| 2026-12-22 | Prepared the refreshed [one-page GIS CV](Jonathan_B_CV.pdf) in the approved compact format. | Replaces the previous résumé at the same path; reflects the SH 29 V2 results and portfolio link when merged. Previous version remains in Git history. |
+
 ## Folder timelines
 
 Each folder has a dated timeline from the listed branch and a pinned history link for every branch containing that folder. The dated entries are not a claim that branch histories are identical.
